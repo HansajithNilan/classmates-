@@ -1,0 +1,85 @@
+name: classmates
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+
+version: 1.0.0+60
+
+environment:
+  sdk: ^3.12.0
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^8.2.0
+  firebase_core: 4.13.0
+  cloud_firestore: ^6.7.1
+  firebase_auth: 6.5.7
+  firebase_storage: 13.4.6
+  google_sign_in: ^7.2.0
+  image_picker: ^1.2.3
+  url_launcher: ^6.3.2
+  shared_preferences: ^2.5.4
+  share_plus: ^13.3.0
+  pdfx: 2.11.0
+  internet_file: 1.3.0
+  flutter_file_saver: 0.10.0
+  purchases_flutter: ^10.13.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+
+  uses-material-design: true
+
+  assets:
+    - assets/homeimage.png
+    - assets/signUpimageupdated.png
+    - assets/mailicon.webp
+    - assets/googleIcon.svg.webp
+    - assets/1_icon.png
+    - assets/2_icon.png
+    - assets/3_icon.png
+    - assets/4_icon.png
+    - assets/postIcon.png
+    - assets/editIcon.png
+    - assets/updatedmessageicon.png
+    - assets/latestmessagevector.png
+    - assets/addconnectionicon.png
+    - assets/expreincepersonicon.png
+    - assets/messageiconupdateone.png
+    - assets/messagesendicon.png
+    - assets/noteicon.png
+    - assets/paperclipicon.png
+    - assets/pictureIocn.png
+    - assets/new_updated_image.jpeg
+    - assets/ExperienceIcon.png
+    - assets/experienceIconUpdated.png
+    - assets/resorcessIcon.png
+    - assets/profileIcon.png
+    - assets/HomeIcon.png
+    - assets/Experiences_Active.png
+    - assets/experienceIconSelected.png
+    - assets/Resources_Active.png
+    - assets/Profile_Active.png
+    - assets/Home_active.png
+    - assets/calenderIcon.png
+    - assets/calenderIconselected.png
+    - assets/removeIcon.png
+    - assets/removeiconup.png
+    - assets/downloadIcon.png
+    - assets/editIconup.png
+    - assets/iconflower.png
+    - assets/note_icon.png
+    - assets/settingIcons/
+    - assets/resourcesIocns/
+    - assets/screensIcons/
